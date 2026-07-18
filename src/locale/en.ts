@@ -74,6 +74,9 @@ After my love for mobile development, I also developed a strong interest in Web 
         'An exercise on "algorithms and data structures" completed during my bachelor\'s degree in computer science.',
 
     // ------------------- posts -------------------
+    // crdt
+    crdtIntroductionDesc: "An introduction to CRDTs, what they are used for, and finally, my implementation of this concept in Dart and Flutter.",
+
     // workspaces react and vite
     workspacesReactAndViteDesc: "How to manage a npm workspace avoiding duplicate libraries.",
 

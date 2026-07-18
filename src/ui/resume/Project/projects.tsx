@@ -1,16 +1,14 @@
 import { LanguageResolver } from "../../../locale";
-import { A, DartPubPackageDetail, List, NpmPackageDetail, Text } from "../../widgets";
+import {
+  A,
+  DartPubPackageDetail,
+  List,
+  NpmPackageDetail,
+  Text,
+} from "../../widgets";
 import { ProjectModel } from "./model";
 
 const projects: (t: LanguageResolver) => ProjectModel[] = (t) => [
-  {
-    title: "Image pipeline",
-    hashtags: [t("library"), "dart"],
-    link: "https://pub.dev/packages/image_pipeline",
-    description: (
-      <DartPubPackageDetail package="image_pipeline" description={t("image_pipelineDesc")} />
-    ),
-  },
   {
     title: "CRDT",
     hashtags: [t("library"), "dart"],
@@ -53,14 +51,28 @@ const projects: (t: LanguageResolver) => ProjectModel[] = (t) => [
     ),
   },
   {
+    title: "Image pipeline",
+    hashtags: [t("library"), "dart"],
+    link: "https://pub.dev/packages/image_pipeline",
+    description: (
+      <DartPubPackageDetail
+        package="image_pipeline"
+        description={t("image_pipelineDesc")}
+      />
+    ),
+  },
+  {
     title: "En Yup Decorator",
     hashtags: [t("library"), "typescript"],
     description: (
-      <NpmPackageDetail package="en-yup-decorator" description={t("enYupDecoratorDesc")} />
+      <NpmPackageDetail
+        package="en-yup-decorator"
+        description={t("enYupDecoratorDesc")}
+      />
     ),
     link: "https://www.npmjs.com/package/en-yup-decorator",
   },
-   {
+  {
     title: "File uploader",
     hashtags: [t("library"), "dart"],
     description: (
@@ -121,7 +133,10 @@ const projects: (t: LanguageResolver) => ProjectModel[] = (t) => [
     title: "En Logger",
     hashtags: [t("library"), "dart"],
     description: (
-      <DartPubPackageDetail package="en_logger" description={t("enLoggerDesc")} />
+      <DartPubPackageDetail
+        package="en_logger"
+        description={t("enLoggerDesc")}
+      />
     ),
     link: "https://pub.dev/packages/en_logger",
   },
@@ -131,7 +146,10 @@ const projects: (t: LanguageResolver) => ProjectModel[] = (t) => [
     hashtags: [t("library"), "dart"],
     link: "https://pub.dev/packages/rich_i18n",
     description: (
-      <DartPubPackageDetail package="rich_i18n" description={t("richI18nDesc")} />
+      <DartPubPackageDetail
+        package="rich_i18n"
+        description={t("richI18nDesc")}
+      />
     ),
   },
   {
@@ -139,7 +157,10 @@ const projects: (t: LanguageResolver) => ProjectModel[] = (t) => [
     hashtags: [t("library"), "dart"],
     link: "https://pub.dev/packages/dart_time",
     description: (
-      <DartPubPackageDetail package="dart_time" description={t("dartTimeDesc")} />
+      <DartPubPackageDetail
+        package="dart_time"
+        description={t("dartTimeDesc")}
+      />
     ),
   },
   {
@@ -148,16 +169,19 @@ const projects: (t: LanguageResolver) => ProjectModel[] = (t) => [
     hashtags: [t("library"), "typescript"],
     link: "https://marketplace.visualstudio.com/items?itemName=MattiaPispisa.en-env-editor",
   },
-  
+
   {
     title: "Data Migration",
     hashtags: [t("library"), "dart"],
     description: (
-      <DartPubPackageDetail package="data_migration" description={t("dataMigrationDesc")} />
+      <DartPubPackageDetail
+        package="data_migration"
+        description={t("dataMigrationDesc")}
+      />
     ),
     link: "https://pub.dev/packages/data_migration",
   },
-  
+
   {
     title: "Posix timezones",
     description: (
@@ -169,7 +193,10 @@ const projects: (t: LanguageResolver) => ProjectModel[] = (t) => [
   {
     title: "Good enums",
     description: (
-      <DartPubPackageDetail package="good_enums" description={t("goodEnumsDesc")} />
+      <DartPubPackageDetail
+        package="good_enums"
+        description={t("goodEnumsDesc")}
+      />
     ),
     hashtags: [t("library"), "dart"],
     link: "https://pub.dev/packages/good_enums",

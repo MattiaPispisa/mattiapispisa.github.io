@@ -4,6 +4,19 @@ import { DevToArticleDetail } from "../../widgets";
 
 const posts: (t: LanguageResolver) => PostModel[] = (t) => [
   {
+    link: "https://dev.to/mattia/crdts-how-to-build-conflict-free-collaborative-apps-and-why-i-decided-to-implement-them-in-dart-7",
+    title:
+      "CRDTs: How to Build Conflict-Free Collaborative Apps (And Why I Decided to Implement Them in Dart)",
+    description: (
+      <DevToArticleDetail
+        id={4153151}
+        description={t("crdtIntroductionDesc")}
+      />
+    ),
+    date: "2026-07-17",
+    hashtags: ["react", "javascript", "workspace"],
+  },
+  {
     link: "https://dev.to/mattia/workspaces-react-and-vite-a-real-world-case-study-for-managing-duplicate-libraries-4ojb",
     title:
       "Workspaces, react and vite. A real-world case study for managing duplicate libraries.",
