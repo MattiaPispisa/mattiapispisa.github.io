@@ -1,3 +1,4 @@
+import { crdtDocs, crdtGreyhoundMarkdown } from "../../../constants/contact";
 import { LanguageResolver } from "../../../locale";
 import {
   A,
@@ -19,6 +20,10 @@ const projects: (t: LanguageResolver) => ProjectModel[] = (t) => [
         description={
           <>
             <Text>{t("crdtDesc")}</Text>
+            <A semantic="primary" hover={true} href={crdtDocs}>
+              {t("crdtDocsLink")}
+            </A>
+            <Text>{t("crdtPackages")}</Text>
             <List
               items={[
                 {
@@ -30,12 +35,28 @@ const projects: (t: LanguageResolver) => ProjectModel[] = (t) => [
                   href: "https://pub.dev/packages/crdt_lf",
                 },
                 {
+                  text: t("crdtLfFlutterDesc"),
+                  href: "https://pub.dev/packages/crdt_lf_flutter",
+                },
+                {
                   text: t("crdtSyncDesc"),
                   href: "https://pub.dev/packages/crdt_socket_sync",
                 },
                 {
                   text: t("crdtHivePlugin"),
                   href: "https://pub.dev/packages/crdt_lf_hive",
+                },
+                {
+                  text: t("crdtSqlitePlugin"),
+                  href: "https://pub.dev/packages/crdt_lf_sqlite",
+                },
+                {
+                  text: t("crdtDriftPlugin"),
+                  href: "https://pub.dev/packages/crdt_lf_drift",
+                },
+                {
+                  text: t("crdtDevtoolsDesc"),
+                  href: "https://github.com/MattiaPispisa/crdt/tree/main/packages/crdt_lf_devtools_extension",
                 },
               ]}
             >
@@ -45,6 +66,9 @@ const projects: (t: LanguageResolver) => ProjectModel[] = (t) => [
                 </A>
               )}
             </List>
+            <A semantic="primary" hover={true} href={crdtGreyhoundMarkdown}>
+              {t("crdtGreyhoundMarkdownDesc")}
+            </A>
           </>
         }
       />

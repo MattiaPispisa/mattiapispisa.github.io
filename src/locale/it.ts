@@ -22,11 +22,18 @@ const it = {
     // dart_time
     dartTimeDesc: "Una libreria Dart completa che estende e potenzia le funzionalità temporali native di Dart. Questa libreria fornisce potenti estensioni per DateTime e Duration, oltre a classi specializzate per operazioni temporali avanzate.",
     // crdt
-    crdtDesc: "Un progetto per la gestione di dati replicabili senza risoluzione di conflitti. Si suddivide in alcune librerie:",
-    hlcDartDesc: "Una libreria che implementa il protocollo HLC (Hybrid Logical Clock) per la gestione di dati replicabili.",
-    crdtLfDesc: "Una libreria che implementa il protocollo CRDT (Conflict-free Replicated Data Type) per la gestione di dati replicabili.",
-    crdtSyncDesc: "Una libreria per sincronizzare documenti crdt in tempo reale tra diversi utenti.",
-    crdtHivePlugin: "Una libreria che supporta la persistenza dei dati crdt utilizzando hive.",
+    crdtDesc: "Un ecosistema local-first per la gestione di dati replicabili senza risoluzione di conflitti in Dart e Flutter: protocollo, sincronizzazione in tempo reale, persistenza e strumenti di sviluppo.",
+    crdtDocsLink: "Documentazione",
+    crdtPackages: "Librerie:",
+    hlcDartDesc: "hlc_dart: Hybrid Logical Clock, l'ordinamento causale degli eventi.",
+    crdtLfDesc: "crdt_lf: il cuore, una implementazione local-first dei CRDT (Conflict-free Replicated Data Type).",
+    crdtLfFlutterDesc: "crdt_lf_flutter: reattività per Flutter, i widget si aggiornano al cambiare dello stato CRDT.",
+    crdtSyncDesc: "crdt_socket_sync: sincronizzazione client/server in tempo reale dei documenti crdt.",
+    crdtDevtoolsDesc: "crdt_lf_devtools_extension: estensione DevTools per ispezionare documenti, change e snapshot.",
+    crdtHivePlugin: "crdt_lf_hive: persistenza con hive.",
+    crdtSqlitePlugin: "crdt_lf_sqlite: persistenza con sqlite3.",
+    crdtDriftPlugin: "crdt_lf_drift: persistenza con drift.",
+    crdtGreyhoundMarkdownDesc: "greyhound_markdown: editor markdown collaborativo in tempo reale costruito sull'ecosistema.",
     // en .env reader
     enEnvReaderDesc: "Un'estensione di Visual Studio Code per gestire i file .env con un'interfaccia utente intuitiva.",
     // en yup decorators

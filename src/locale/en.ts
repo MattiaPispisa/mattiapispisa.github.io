@@ -23,11 +23,18 @@ After my love for mobile development, I also developed a strong interest in Web 
     // dart_time
     dartTimeDesc: "A comprehensive Dart library that extends and enhances Dart's built-in time functionality. This library provides powerful extensions to DateTime and Duration, plus specialized classes for advanced time operations.",
     // crdt
-    crdtDesc: "A project for managing conflict free replicated data. It is divided into several libraries:",
-    hlcDartDesc: "A library that implements the HLC (Hybrid Logical Clock) protocol for managing replicated data.",
-    crdtLfDesc: "A library that implements the CRDT (Conflict-free Replicated Data Type) protocol for managing replicated data.",
-    crdtSyncDesc: "A library for synchronizing crdt documents in real time between different users.",
-    crdtHivePlugin: "A library that supports the persistence of crdt data using hive.",
+    crdtDesc: "A local-first ecosystem for conflict free replicated data in Dart and Flutter: core protocol, real time sync, persistence adapters and tooling.",
+    crdtDocsLink: "Documentation",
+    crdtPackages: "Packages:",
+    hlcDartDesc: "hlc_dart: Hybrid Logical Clock, the causal ordering of the events.",
+    crdtLfDesc: "crdt_lf: the core, a local-first CRDT (Conflict-free Replicated Data Type) implementation.",
+    crdtLfFlutterDesc: "crdt_lf_flutter: Flutter reactivity, widgets rebuild when the CRDT state changes.",
+    crdtSyncDesc: "crdt_socket_sync: real time client/server synchronization of crdt documents.",
+    crdtDevtoolsDesc: "crdt_lf_devtools_extension: DevTools extension to inspect documents, changes and snapshots.",
+    crdtHivePlugin: "crdt_lf_hive: persistence with hive.",
+    crdtSqlitePlugin: "crdt_lf_sqlite: persistence with sqlite3.",
+    crdtDriftPlugin: "crdt_lf_drift: persistence with drift.",
+    crdtGreyhoundMarkdownDesc: "greyhound_markdown: real time collaborative markdown editor built on the ecosystem.",
     // en .env reader
     enEnvReaderDesc: "A Visual Studio Code extension for managing .env files with a user-friendly interface.",
     // en yup decorators

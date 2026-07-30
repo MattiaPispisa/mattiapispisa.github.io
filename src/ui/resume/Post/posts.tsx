@@ -14,7 +14,7 @@ const posts: (t: LanguageResolver) => PostModel[] = (t) => [
       />
     ),
     date: "2026-07-17",
-    hashtags: ["react", "javascript", "workspace"],
+    hashtags: ["dart", "crdt"],
   },
   {
     link: "https://dev.to/mattia/workspaces-react-and-vite-a-real-world-case-study-for-managing-duplicate-libraries-4ojb",

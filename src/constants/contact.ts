@@ -9,6 +9,8 @@ const resumeEn = "resume.en.pdf";
 const igMontanri = "https://www.instagram.com/montanari_scarsi/";
 const merito = "merito.jpeg";
 const profileSite = "https://mattiapispisa.it";
+const crdtDocs = `${profileSite}/crdt/`;
+const crdtGreyhoundMarkdown = `${crdtDocs}greyhound_markdown/`;
 const birthday = "1997-11-12"
 
-export { mail, profileImage, resumeIt, resumeEn, igMontanri, merito, profileSite, birthday };
+export { mail, profileImage, resumeIt, resumeEn, igMontanri, merito, profileSite, crdtDocs, crdtGreyhoundMarkdown, birthday };
