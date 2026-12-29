@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "it.mattiapispisa.ninjagreyhound",
+      "sha256_cert_fingerprints": [
+        "89:45:A2:41:69:4D:F1:BD:5B:BC:D0:63:45:32:EC:B3:D3:EC:22:1E:11:C4:3D:C3:78:9A:70:FD:7A:1C:BD:D2"
+      ]
+    }
+  }
+]
